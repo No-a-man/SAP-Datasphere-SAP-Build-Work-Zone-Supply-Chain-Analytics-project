@@ -1,0 +1,3 @@
+ProductID,WarehouseID,Quantity,SafetyStock
+PRD01,WH01,120,50
+PRD02,WH02,30,40

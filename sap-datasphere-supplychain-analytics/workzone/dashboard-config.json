@@ -1,0 +1,7 @@
+{
+  "dashboardTitle": "Supply Chain Analytics",
+  "tiles": [
+    { "title": "On-Time Deliveries", "dataSource": "Shipment_Delays", "type": "KPI" },
+    { "title": "Inventory Risk", "dataSource": "Inventory", "type": "Chart" }
+  ]
+}
